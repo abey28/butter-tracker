@@ -1,0 +1,8 @@
+name = "butter-tracker"
+compatibility_date = "2024-01-01"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "butter-tracker-db"
+database_id = "ffbee3ec-e790-482b-a090-d46ecb6a744e"
